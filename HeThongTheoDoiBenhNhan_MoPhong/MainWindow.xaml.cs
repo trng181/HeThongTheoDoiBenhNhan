@@ -140,11 +140,11 @@ public partial class MainWindow : Window
 
             await _mqttClient.PublishAsync(msg);
 
-            // Kiểm tra vượt ngưỡng nguy hiểm của từng Node
+            /* Kiểm tra vượt ngưỡng nguy hiểm của từng Node
             if (node.HeartRate > 130 || node.SpO2 < 90)
             {
                 await SendSosForNodeAsync(node, "AUTO_THRESHOLD");
-            }
+            } */
         }
 
         int activeCount = Nodes.Count(n => n.IsActive);
