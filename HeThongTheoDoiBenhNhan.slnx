@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HeThongTheoDoiBenhNhan_App/HeThongTheoDoiBenhNhan_App.csproj" Id="16f90860-16c2-42a8-b042-aeb6dba4ece4" />
+  <Project Path="HeThongTheoDoiBenhNhan_MoPhong/HeThongTheoDoiBenhNhan_MoPhong.csproj" Id="bf514da1-b73f-4b05-aa6a-9012c6a3ede7" />
+  <Project Path="HeThongTheoDoiBenhNhan_Server/HeThongTheoDoiBenhNhan_Server.csproj" />
+</Solution>
